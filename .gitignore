@@ -1,0 +1,40 @@
+# Node.js
+node_modules/
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+/dist
+/build
+/frontend/dist
+/backend/dist
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Database dumps
+*.sql
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+
+# Coverage
+coverage/
+
+# Misc
+*.bak
+*.tmp
+
+# Ignore test payloads and local setup
+/backend/test_payload.json
+/database/
+/setup.bat
+/setup.sh
